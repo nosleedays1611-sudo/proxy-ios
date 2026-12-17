@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>PROXY IOS — Generator</title>
+<style>
+/*
+Manrope — font subset used only for the PROXY IOS wordmark.
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{
+  font-family:"Remote Brand";
+  src:url(data:font/ttf;base64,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) format("truetype");
+  font-style:normal;
+  font-weight:500;
+  font-display:swap;
+}
+@property --border-angle{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{--black:#000;--paper:#f0f0f0;--muted:rgba(255,255,255,.46);--line:rgba(255,255,255,.09);--ease:cubic-bezier(.77,0,.175,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{width:100%;min-height:100%;background:#000}
+body{overflow-x:hidden;color:#fff;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,input,select,textarea{font:inherit}
+button{color:inherit}
+button:disabled,input:disabled{opacity:.45;cursor:not-allowed}
+#petals,#cursor-light{position:fixed;inset:0;pointer-events:none}
+#petals{z-index:0;width:100%;height:100%}
+#cursor-light{z-index:1;width:420px;height:420px;inset:auto;left:0;top:0;border-radius:50%;opacity:0;background:radial-gradient(circle,rgba(255,255,255,.105),rgba(255,255,255,.04) 32%,transparent 70%);filter:blur(8px);mix-blend-mode:screen;will-change:transform,opacity}
+.top-veil{position:fixed;z-index:3;inset:0 0 auto;height:132px;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.16) 68%,transparent);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);mask-image:linear-gradient(#000 0%,rgba(0,0,0,.8) 42%,transparent 100%)}
+.brand{position:fixed;z-index:5;top:max(30px,env(safe-area-inset-top));left:max(36px,env(safe-area-inset-left));display:flex;align-items:baseline;gap:11px;color:#fff;background:linear-gradient(105deg,#f0f0f0,#a8a8a8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-family:"Remote Brand","Trebuchet MS",sans-serif;font-size:clamp(21px,2vw,27px);font-weight:500;line-height:1;letter-spacing:.15em;white-space:nowrap;user-select:none}
+.brand small{font-family:Inter,ui-sans-serif,sans-serif;font-size:8px;font-weight:600;letter-spacing:.2em;opacity:.58}
+.login-screen{position:relative;z-index:2;display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:100px 20px 48px}
+.login-content{width:min(390px,100%)}
+.login-heading{margin-bottom:25px;text-align:center}
+.eyebrow{color:rgba(255,255,255,.36);font-size:9px;font-weight:650;letter-spacing:.18em;text-transform:uppercase}
+.login-heading h1{margin-top:10px;color:#f0f0f0;font-size:31px;font-weight:550;letter-spacing:-.035em}
+.login-heading p{margin-top:10px;color:var(--muted);font-size:12px;line-height:1.6}
+.panel{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(10,10,10,.3);box-shadow:0 0 26px rgba(255,255,255,.025),inset 0 1px 0 rgba(255,255,255,.025);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.panel::before{content:"";position:absolute;z-index:2;inset:0;padding:1px;border-radius:inherit;background:conic-gradient(from var(--border-angle),transparent 0 68%,rgba(240,240,240,.05) 73%,rgba(240,240,240,.8) 82%,rgba(240,240,240,.08) 90%,transparent 97%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;animation:border-rotate 6s linear infinite}
+.panel>*{position:relative;z-index:1}
+@keyframes border-rotate{to{--border-angle:360deg}}
+.login-panel{padding:23px}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.field+.field{margin-top:15px}
+.field label,.section-label{color:rgba(255,255,255,.42);font-size:9px;font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+.input{width:100%;min-width:0;min-height:46px;padding:0 13px;border:1px solid rgba(255,255,255,.12);border-radius:9px;outline:0;background:rgba(255,255,255,.025);color:#eee;font-size:13px;transition:border-color .18s,background .18s,box-shadow .18s}
+.input::placeholder{color:rgba(255,255,255,.24)}
+.input:focus{border-color:rgba(255,255,255,.38);background:rgba(255,255,255,.04);box-shadow:0 0 0 3px rgba(255,255,255,.035)}
+textarea.input{min-height:76px;padding-top:12px;resize:vertical}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 17px;border:1px solid rgba(255,255,255,.15);border-radius:9px;background:rgba(255,255,255,.065);color:#f0f0f0;font-size:11px;font-weight:620;letter-spacing:.025em;cursor:pointer;transition:background .18s,border-color .18s,transform .18s,color .18s}
+.button:hover{background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.27)}
+.button:active{transform:scale(.985)}
+.button.primary{width:100%;min-height:49px;margin-top:20px;background:rgba(255,255,255,.9);color:#111;border-color:#fff}
+.button.primary:hover{background:#fff}
+.button.ghost{background:transparent;border-color:rgba(255,255,255,.1)}
+.button.danger{color:rgba(255,155,155,.85);border-color:rgba(255,110,110,.15);background:rgba(255,80,80,.035)}
+.button.small{min-height:34px;padding:0 11px;border-radius:7px;font-size:9px}
+.button svg,.icon-button svg,.nav-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.feedback{min-height:18px;margin-top:12px;color:rgba(255,255,255,.55);font-size:11px;line-height:1.5;text-align:center}
+.feedback.error{color:#ff9b9b}
+.feedback:empty{display:none}
+.login-note{margin-top:15px;color:rgba(255,255,255,.34);font-size:10px;line-height:1.55;text-align:center}
+.dashboard{position:relative;z-index:2;width:min(1160px,100%);margin:0 auto;padding:116px 28px 132px}
+.top-actions{position:fixed;z-index:5;top:22px;right:32px;display:flex;align-items:center;gap:12px}
+.account-chip{display:flex;align-items:center;gap:10px;color:#eee}
+.account-avatar{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.13);border-radius:50%;background:rgba(255,255,255,.025);color:rgba(255,255,255,.7)}
+.account-avatar svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5}
+.account-meta{display:flex;flex-direction:column;gap:4px;min-width:0}
+.account-name{max-width:145px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:600}
+.account-status{display:flex;align-items:center;gap:5px;color:rgba(255,255,255,.42);font-size:9px;white-space:nowrap}
+.status-dot{width:5px;height:5px;border-radius:50%;background:#35e28c}
+.icon-button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:0;background:transparent;color:rgba(255,255,255,.68);cursor:pointer;transition:color .18s,transform .18s}
+.icon-button:hover{color:#fff;transform:translateY(-1px)}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:23px}
+.page-title{color:#f0f0f0;font-size:34px;font-weight:550;letter-spacing:-.035em;line-height:1.15}
+.page-desc{max-width:620px;margin-top:9px;color:var(--muted);font-size:13px;line-height:1.6}
+.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.stat-card{padding:18px;border:1px solid rgba(255,255,255,.085);border-radius:12px;background:rgba(255,255,255,.018);backdrop-filter:blur(5px)}
+.stat-label{color:rgba(255,255,255,.37);font-size:9px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.stat-value{margin-top:9px;color:#eee;font-size:27px;font-weight:520;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.stat-note{margin-top:4px;color:rgba(255,255,255,.32);font-size:9px}
+.panel-section{padding:22px 24px;border-bottom:1px solid rgba(255,255,255,.07)}
+.panel-section:last-child{border-bottom:0}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
+.section-title{color:rgba(255,255,255,.88);font-size:13px;font-weight:600}
+.section-note{color:rgba(255,255,255,.36);font-size:10px;line-height:1.5}
+.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.choice-card{display:flex;align-items:flex-start;gap:12px;min-height:76px;padding:15px;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:rgba(255,255,255,.018);text-align:left;cursor:pointer;transition:border-color .18s,background .18s}
+.choice-card:hover{background:rgba(255,255,255,.035)}
+.choice-card.active{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.065)}
+.choice-radio{width:13px;height:13px;margin-top:2px;border:1px solid rgba(255,255,255,.3);border-radius:50%;box-shadow:inset 0 0 0 3px #0b0b0b}
+.choice-card.active .choice-radio{background:#eee;border-color:#eee}
+.choice-name{display:block;color:rgba(255,255,255,.88);font-size:12px;font-weight:600}
+.choice-desc{display:block;margin-top:5px;color:rgba(255,255,255,.38);font-size:10px;line-height:1.45}
+.duration-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px}
+.duration-button{min-height:42px;padding:6px;border:1px solid rgba(255,255,255,.085);border-radius:8px;background:transparent;color:rgba(255,255,255,.43);font-size:10px;cursor:pointer}
+.duration-button:hover{color:#fff;background:rgba(255,255,255,.03)}
+.duration-button.active{border-color:rgba(255,255,255,.34);background:rgba(255,255,255,.07);color:#f0f0f0}
+.form-grid{display:grid;grid-template-columns:120px minmax(0,1fr);gap:13px;margin-top:17px}
+.generated-wrap{margin-top:20px;border-top:1px solid rgba(255,255,255,.07);padding-top:18px}
+.generated-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.generated-output{width:100%;min-height:88px;max-height:230px;overflow:auto;padding:14px;border:1px solid rgba(255,255,255,.08);border-radius:9px;background:rgba(0,0,0,.24);color:rgba(255,255,255,.74);font:11px/1.8 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+.toolbar{display:grid;grid-template-columns:minmax(200px,1fr) auto;gap:12px;align-items:center}
+.search-wrap{position:relative}
+.search-wrap svg{position:absolute;left:13px;top:50%;width:16px;height:16px;transform:translateY(-50%);fill:none;stroke:rgba(255,255,255,.3);stroke-width:1.6}
+.search-wrap .input{padding-left:39px}
+.status-filters{display:flex;gap:6px;margin-top:13px;overflow-x:auto;padding-bottom:3px;scrollbar-width:none}
+.status-filters::-webkit-scrollbar{display:none}
+.filter-button{flex:0 0 auto;min-height:33px;padding:0 11px;border:1px solid transparent;border-radius:8px;background:transparent;color:rgba(255,255,255,.38);font-size:9px;cursor:pointer}
+.filter-button:hover{color:#fff;background:rgba(255,255,255,.035)}
+.filter-button.active{border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.07);color:#eee}
+.bulk-panel{margin-top:17px;padding-top:16px;border-top:1px solid rgba(255,255,255,.065)}
+.bulk-row{display:flex;flex-wrap:wrap;gap:7px}
+.bulk-hours{display:flex;gap:7px;min-width:min(100%,270px)}
+.bulk-hours .input{width:90px;min-height:34px;font-size:10px}
+.selection-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding:12px 0;border-top:1px solid rgba(255,255,255,.065)}
+.selection-left,.selection-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.check-label{display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,.5);font-size:10px;cursor:pointer}
+.check{width:14px;height:14px;accent-color:#ddd;cursor:pointer}
+.selected-count{color:rgba(255,255,255,.3);font-size:9px}
+.table-wrap{overflow-x:auto;margin:0 -24px -22px}
+table{width:100%;border-collapse:collapse;table-layout:auto}
+th{padding:12px 10px;border-top:1px solid rgba(255,255,255,.065);border-bottom:1px solid rgba(255,255,255,.065);color:rgba(255,255,255,.31);font-size:8px;font-weight:650;letter-spacing:.12em;text-align:left;white-space:nowrap}
+th:first-child,td:first-child{padding-left:24px}
+th:last-child,td:last-child{padding-right:24px}
+td{padding:14px 10px;border-bottom:1px solid rgba(255,255,255,.05);color:rgba(255,255,255,.55);font-size:10px;vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:rgba(255,255,255,.017)}
+.key-code{color:rgba(255,255,255,.9);font:10px ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.key-note{display:block;max-width:170px;margin-top:5px;overflow:hidden;text-overflow:ellipsis;color:rgba(255,255,255,.28);font-size:8px;white-space:nowrap}
+.plan-badge,.status-badge{display:inline-flex;align-items:center;min-height:23px;padding:0 8px;border:1px solid rgba(255,255,255,.09);border-radius:6px;background:rgba(255,255,255,.025);color:rgba(255,255,255,.57);font-size:8px;font-weight:600;text-transform:uppercase;white-space:nowrap}
+.plan-badge.advanced{border-color:rgba(255,255,255,.25);color:#eee;background:rgba(255,255,255,.07)}
+.status-badge.active{color:#79dcb0;border-color:rgba(70,210,150,.14)}
+.status-badge.paused{color:#e1c17b;border-color:rgba(225,193,123,.14)}
+.status-badge.expired,.status-badge.disabled{color:#df9292;border-color:rgba(255,120,120,.12)}
+.ip-value{font:9px ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.action-menu{position:relative;min-width:92px}
+.action-menu summary{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 10px;border:1px solid rgba(255,255,255,.1);border-radius:7px;color:rgba(255,255,255,.6);font-size:9px;cursor:pointer;list-style:none;user-select:none}
+.action-menu summary::-webkit-details-marker{display:none}
+.action-menu[open] summary{background:rgba(255,255,255,.07);color:#fff}
+.action-popover{position:absolute;z-index:12;right:0;top:calc(100% + 7px);display:grid;grid-template-columns:repeat(2,minmax(105px,1fr));gap:5px;width:230px;padding:7px;border:1px solid rgba(255,255,255,.13);border-radius:10px;background:rgba(10,10,10,.97);box-shadow:0 16px 44px rgba(0,0,0,.55);backdrop-filter:blur(18px)}
+.action-popover .button{width:100%;min-height:32px;padding:0 8px;font-size:8px}
+.empty-state{padding:45px 20px;color:rgba(255,255,255,.35);font-size:11px;text-align:center}
+.config-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.config-list{display:grid;gap:0}
+.config-row{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.055)}
+.config-row:last-child{border-bottom:0}
+.config-label{color:rgba(255,255,255,.36);font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.config-value{max-width:65%;color:rgba(255,255,255,.78);font-size:11px;line-height:1.5;text-align:right;overflow-wrap:anywhere}
+.config-value.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px}
+.config-help{margin-top:15px;color:rgba(255,255,255,.36);font-size:10px;line-height:1.65}
+.bottom-nav{position:fixed;z-index:6;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;width:min(430px,calc(100vw - 28px));padding:6px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(8,8,8,.58);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px)}
+.nav-btn{display:flex;flex:1;min-width:0;min-height:52px;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:6px 8px;border:0;border-radius:9px;background:transparent;color:rgba(255,255,255,.4);font-size:10px;cursor:pointer;transition:color .18s,background .18s}
+.nav-btn:hover{color:#eee}
+.nav-btn.active{background:rgba(255,255,255,.085);color:#f0f0f0}
+.modal{position:fixed;z-index:30;inset:0;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.7);backdrop-filter:blur(10px);opacity:0;transition:opacity .16s}
+.modal.open{opacity:1}
+.modal-card{width:min(400px,100%);padding:23px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(12,12,12,.94);box-shadow:0 25px 80px rgba(0,0,0,.6);transform:translateY(8px);transition:transform .18s}
+.modal.open .modal-card{transform:translateY(0)}
+.modal-title{color:#eee;font-size:18px;font-weight:560;letter-spacing:-.02em}
+.modal-text{margin-top:10px;color:rgba(255,255,255,.48);font-size:11px;line-height:1.65;overflow-wrap:anywhere}
+.modal-input{margin-top:17px}
+.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:21px}
+.modal-actions .button{width:100%;margin:0}
+.toast{position:fixed;z-index:40;left:50%;bottom:96px;max-width:min(420px,calc(100vw - 32px));padding:12px 16px;border:1px solid rgba(255,255,255,.13);border-radius:9px;background:rgba(12,12,12,.93);color:rgba(255,255,255,.83);box-shadow:0 15px 45px rgba(0,0,0,.5);font-size:11px;line-height:1.5;text-align:center;opacity:0;pointer-events:none;transform:translate(-50%,8px);transition:opacity .18s,transform .18s;backdrop-filter:blur(14px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid rgba(255,255,255,.8);outline-offset:3px}
+@media(max-width:800px){
+  .brand{left:20px;top:24px;font-size:19px;gap:7px}.brand small{font-size:6px}
+  .dashboard{padding:102px 15px 116px}.top-actions{top:16px;right:15px;gap:7px}.account-name{max-width:86px;font-size:11px}.account-avatar{width:35px;height:35px}.account-status{font-size:7px}.icon-button{width:37px;height:37px}
+  .page-title{font-size:29px}.page-desc{font-size:12px}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat-card{padding:15px}.stat-value{font-size:24px}
+  .panel-section{padding:19px 17px}.duration-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.config-grid{grid-template-columns:1fr}.toolbar{grid-template-columns:1fr}.toolbar>.button{width:100%}
+  .table-wrap{overflow:visible;margin:0 -17px -19px}table,tbody,tr,td{display:block;width:100%}thead{display:none}tbody tr{position:relative;padding:15px 17px;border-bottom:1px solid rgba(255,255,255,.075)}tbody tr:last-child{border-bottom:0}td{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 0;border:0;text-align:right}td::before{content:attr(data-label);color:rgba(255,255,255,.27);font-size:8px;font-weight:600;letter-spacing:.09em;text-align:left}td:first-child,td:last-child{padding-left:0;padding-right:0}td.select-cell{position:absolute;right:17px;top:16px;width:auto}td.select-cell::before{display:none}td.key-td{display:block;padding-right:30px;text-align:left}td.key-td::before{display:block;margin-bottom:7px}.key-note{max-width:240px}.action-menu{width:100%}.action-menu summary{width:100%}.action-popover{left:0;right:0;width:100%}
+  .selection-bar{align-items:flex-start;flex-direction:column}.selection-actions{width:100%}.selection-actions .button{flex:1}.config-value{max-width:58%}
+}
+@media(max-width:440px){
+  .brand small{display:none}.account-chip{gap:6px}.account-name{max-width:70px}.account-avatar{width:32px;height:32px}.account-status{font-size:6.5px}
+  .choice-grid{grid-template-columns:1fr}.choice-card{min-height:66px}.form-grid{grid-template-columns:1fr}.duration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bulk-hours{width:100%}.bulk-hours .input{flex:1}.bulk-hours .button{flex:1}.modal-card{padding:20px}.config-row{gap:12px}.config-value{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#cursor-light{display:none}}
+</style>
+</head>
+<body>
+<canvas id="petals" aria-hidden="true"></canvas>
+<div id="cursor-light" aria-hidden="true"></div>
+<div class="top-veil" aria-hidden="true"></div>
+<header class="brand">PROXY IOS <small>GENERATOR</small></header>
+
+<main id="loginScreen" class="login-screen">
+  <div class="login-content">
+    <div class="login-heading"><div class="eyebrow">Acesso administrativo</div><h1>Proxy Generator</h1><p>Gerencie keys Basic e Advanced em um só lugar.</p></div>
+    <form id="loginForm" class="panel login-panel">
+      <div class="field"><label for="username">Usuário</label><input id="username" class="input" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Digite seu usuário" required></div>
+      <div class="field"><label for="password">Senha</label><input id="password" class="input" type="password" autocomplete="current-password" placeholder="Digite sua senha" required></div>
+      <button id="loginButton" class="button primary" type="submit">Entrar no gerador</button>
+      <div id="loginError" class="feedback error" role="alert" aria-live="polite"></div>
+    </form>
+    <p class="login-note">proxygenerator.shardweb.app · acesso restrito</p>
+  </div>
+</main>
+
+<section id="dashboard" class="dashboard" aria-label="Painel Proxy Generator" hidden>
+  <div class="top-actions">
+    <div class="account-chip">
+      <span class="account-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20a7 7 0 0 1 14 0"></path></svg></span>
+      <span class="account-meta"><span id="adminName" class="account-name">Administrador</span><span class="account-status"><span class="status-dot"></span>Online · gerador</span></span>
+    </div>
+    <button id="logoutButton" class="icon-button" type="button" aria-label="Sair do gerador" title="Sair"><svg viewBox="0 0 24 24"><path d="M10 5H6.8A2.8 2.8 0 0 0 4 7.8v8.4A2.8 2.8 0 0 0 6.8 19H10"></path><path d="M14 8l4 4-4 4"></path><path d="M8.5 12H18"></path></svg></button>
+  </div>
+
+  <section class="panel-page" data-panel="Generate" aria-labelledby="generateTitle">
+    <div class="page-head"><div><h1 id="generateTitle" class="page-title">Gerador</h1><p class="page-desc">Crie keys PROXY IOS com plano de acesso e duração independentes.</p></div></div>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-label">Total</div><div id="statTotal" class="stat-value">0</div><div class="stat-note">keys no banco</div></div>
+      <div class="stat-card"><div class="stat-label">Ativas</div><div id="statActive" class="stat-value">0</div><div class="stat-note">em uso agora</div></div>
+      <div class="stat-card"><div class="stat-label">Unused</div><div id="statUnused" class="stat-value">0</div><div class="stat-note">prontas para ativar</div></div>
+      <div class="stat-card"><div class="stat-label">Advanced</div><div id="statAdvanced" class="stat-value">0</div><div class="stat-note">com Histórico</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-section">
+        <div class="section-head"><span class="section-title">Plano de acesso</span><span class="section-note">Define os recursos liberados</span></div>
+        <div class="choice-grid" role="group" aria-label="Plano de acesso">
+          <button class="choice-card active" type="button" data-plan-choice="basic" aria-pressed="true"><span class="choice-radio"></span><span><span class="choice-name">Basic</span><span class="choice-desc">Aim, Download e Config.</span></span></button>
+          <button class="choice-card" type="button" data-plan-choice="advanced" aria-pressed="false"><span class="choice-radio"></span><span><span class="choice-name">Advanced</span><span class="choice-desc">Tudo do Basic + Histórico.</span></span></button>
+        </div>
+      </div>
+      <div class="panel-section">
+        <div class="section-head"><span class="section-title">Duração da key</span><span class="section-note">O tempo começa na primeira ativação</span></div>
+        <div class="duration-grid" role="group" aria-label="Duração da key">
+          <button class="duration-button active" type="button" data-duration-choice="1" aria-pressed="true">1 dia</button>
+          <button class="duration-button" type="button" data-duration-choice="7" aria-pressed="false">7 dias</button>
+          <button class="duration-button" type="button" data-duration-choice="30" aria-pressed="false">30 dias</button>
+          <button class="duration-button" type="button" data-duration-choice="lifetime" aria-pressed="false">Lifetime</button>
+          <button class="duration-button" type="button" data-duration-choice="custom" aria-pressed="false">Personalizada</button>
+        </div>
+        <div id="customDaysWrap" class="field" style="margin-top:13px" hidden><label for="customDays">Dias personalizados</label><input id="customDays" class="input" type="number" inputmode="decimal" min="0.01" max="100000" step="0.01" value="1"></div>
+        <div class="form-grid">
+          <div class="field"><label for="quantity">Quantidade</label><input id="quantity" class="input" type="number" inputmode="numeric" min="1" max="100" value="1"></div>
+          <div class="field"><label for="note">Observação opcional</label><input id="note" class="input" maxlength="200" placeholder="Cliente, pedido ou referência"></div>
+        </div>
+        <button id="generateButton" class="button primary" type="button">Gerar PROXY-IOS</button>
+        <div id="generateFeedback" class="feedback" role="status" aria-live="polite"></div>
+        <div class="generated-wrap">
+          <div class="generated-head"><span class="section-label">Keys geradas</span><button id="copyGenerated" class="button small ghost" type="button" disabled>Copiar geradas</button></div>
+          <pre id="generated" class="generated-output">As novas keys aparecerão aqui.</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel-page" data-panel="Keys" aria-labelledby="keysTitle" hidden>
+    <div class="page-head"><div><h1 id="keysTitle" class="page-title">Keys</h1><p class="page-desc">Consulte e gerencie licenças, planos, validade e IPv4.</p></div><span id="resultCount" class="section-note">0 resultados</span></div>
+    <div class="panel">
+      <div class="panel-section">
+        <div class="toolbar">
+          <div class="search-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg><input id="search" class="input" placeholder="Buscar PROXY-IOS-XXXXXX" autocapitalize="characters" spellcheck="false" aria-label="Buscar keys"></div>
+          <button id="refresh" class="button ghost" type="button">Atualizar lista</button>
+        </div>
+        <div class="status-filters" role="group" aria-label="Filtrar por status">
+          <button class="filter-button active" type="button" data-status-filter="">Todas</button>
+          <button class="filter-button" type="button" data-status-filter="unused">Unused</button>
+          <button class="filter-button" type="button" data-status-filter="active">Ativas</button>
+          <button class="filter-button" type="button" data-status-filter="paused">Pausadas</button>
+          <button class="filter-button" type="button" data-status-filter="disabled">Desativadas</button>
+          <button class="filter-button" type="button" data-status-filter="expired">Expiradas</button>
+        </div>
+        <div class="bulk-panel">
+          <div class="section-head"><span class="section-label">Ações em lote</span><span class="section-note">Aplicam-se a todas as keys, não apenas à página</span></div>
+          <div class="bulk-row">
+            <button id="pauseAll" class="button small ghost" type="button">Pausar todas</button>
+            <button id="resumeAll" class="button small ghost" type="button">Despausar todas</button>
+            <button id="resetIpv4All" class="button small ghost" type="button">Resetar IPv4 de todas</button>
+            <div class="bulk-hours"><input id="bulkHours" class="input" type="number" min="0.01" max="100000" step="0.01" placeholder="Horas" aria-label="Horas para adicionar a todas"><button id="addHoursAll" class="button small ghost" type="button">Adicionar a todas</button></div>
+          </div>
+        </div>
+        <div class="selection-bar">
+          <div class="selection-left"><label class="check-label" for="selectAll"><input id="selectAll" class="check" type="checkbox">Selecionar todas</label><span id="selectedCount" class="selected-count">0 selecionadas</span></div>
+          <div class="selection-actions"><button id="copySelected" class="button small ghost" type="button" disabled>Copiar selecionadas</button><button id="deleteSelected" class="button small danger" type="button" disabled>Excluir selecionadas</button></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th></th><th>KEY</th><th>PLANO</th><th>DURAÇÃO</th><th>STATUS</th><th>EXPIRA</th><th>IPV4</th><th>AÇÕES</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div id="emptyState" class="empty-state" hidden>Nenhuma key encontrada.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel-page" data-panel="Config" aria-labelledby="configTitle" hidden>
+    <div class="page-head"><div><h1 id="configTitle" class="page-title">Config</h1><p class="page-desc">Informações públicas da integração com o backend da PROXY IOS.</p></div></div>
+    <div class="config-grid">
+      <div class="panel"><div class="panel-section"><div class="section-head"><span class="section-title">Serviço</span><span id="serviceStatus" class="status-badge">Verificando</span></div><div class="config-list">
+        <div class="config-row"><span class="config-label">URL do gerador</span><span class="config-value mono">https://proxygenerator.shardweb.app</span></div>
+        <div class="config-row"><span class="config-label">Prefixo</span><span class="config-value mono">PROXY-IOS-XXXXXX</span></div>
+        <div class="config-row"><span class="config-label">Planos</span><span class="config-value">Basic · Advanced</span></div>
+        <div class="config-row"><span class="config-label">Trocas de IPv4</span><span class="config-value">10 por key</span></div>
+        <div class="config-row"><span class="config-label">Banco</span><span class="config-value">SQLite persistente</span></div>
+      </div></div></div>
+      <div class="panel"><div class="panel-section"><div class="section-head"><span class="section-title">Integração privada</span><span class="section-note">Servidor para servidor</span></div><div class="config-list">
+        <div class="config-row"><span class="config-label">Ativação</span><span class="config-value mono">POST /api/client/activate</span></div>
+        <div class="config-row"><span class="config-label">Sincronização</span><span class="config-value mono">POST /api/client/sync-ipv4</span></div>
+        <div class="config-row"><span class="config-label">Uso de trocas</span><span class="config-value mono">GET /api/client/ip-changes</span></div>
+        <div class="config-row"><span class="config-label">Segredo</span><span id="syncStatus" class="config-value">Verificando configuração</span></div>
+      </div><p class="config-help">Use o mesmo valor de <strong>PROXY_IP_SYNC_SECRET</strong> no gerador e no backend da PROXY IOS. O segredo nunca é exibido nesta página nem enviado ao navegador.</p></div></div>
+    </div>
+  </section>
+
+  <nav class="bottom-nav" aria-label="Áreas do gerador">
+    <button class="nav-btn active" data-page="Generate" type="button" aria-current="page"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="8"></circle></svg><span>Gerar</span></button>
+    <button class="nav-btn" data-page="Keys" type="button"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"></circle><path d="m11 12 8-8M15 4l3 3M17 2l3 3"></path></svg><span>Keys</span></button>
+    <button class="nav-btn" data-page="Config" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19 13.5v-3l-2-.7a7 7 0 0 0-.7-1.7l.9-1.9-2.1-2.1-1.9.9a7 7 0 0 0-1.7-.7L10.5 2h-3l-.7 2a7 7 0 0 0-1.7.7l-1.9-.9-2.1 2.1.9 1.9a7 7 0 0 0-.7 1.7l-2 .7v3l2 .7a7 7 0 0 0 .7 1.7l-.9 1.9 2.1 2.1 1.9-.9a7 7 0 0 0 1.7.7l.7 2h3l.7-2a7 7 0 0 0 1.7-.7l1.9.9 2.1-2.1-.9-1.9a7 7 0 0 0 .7-1.7z" transform="translate(2.5 0) scale(.8)"></path></svg><span>Config</span></button>
+  </nav>
+</section>
+
+<div id="modal" class="modal" hidden>
+  <div id="modalCard" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalText">
+    <h2 id="modalTitle" class="modal-title">Confirmar</h2><p id="modalText" class="modal-text"></p>
+    <div id="modalInputWrap" class="modal-input" hidden><label id="modalInputLabel" class="section-label" for="modalInput"></label><input id="modalInput" class="input" style="margin-top:8px"></div>
+    <div class="modal-actions"><button id="modalCancel" class="button ghost" type="button">Cancelar</button><button id="modalConfirm" class="button ghost" type="button">Confirmar</button></div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  "use strict";
+
+  const $ = selector => document.querySelector(selector);
+  const $$ = selector => [...document.querySelectorAll(selector)];
+  const STORAGE_KEY = "proxygenerator_admin_session_v1";
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  let token = "";
+  let adminUsername = "Administrador";
+  let accessPlan = "basic";
+  let durationPlan = "1";
+  let generatedKeys = [];
+  let selectedKeys = new Set();
+  let currentKeys = [];
+  let statusFilter = "";
+  let activePage = "Generate";
+  let toastTimer = 0;
+  let searchTimer = 0;
+  let keysRequestId = 0;
+  let globalBusy = false;
+  let modalResolver = null;
+  let modalReturnFocus = null;
+  let modalCloseTimer = 0;
+
+  try { token = localStorage.getItem(STORAGE_KEY) || ""; } catch {}
+
+  function toast(message) {
+    const element = $("#toast");
+    element.textContent = String(message || "");
+    element.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => element.classList.remove("show"), 2600);
+  }
+
+  function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, character => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[character]);
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.style.cssText = "position:fixed;opacity:0;pointer-events:none";
+      document.body.appendChild(area);
+      area.select();
+      document.execCommand("copy");
+      area.remove();
+    }
+  }
+
+  async function api(url, options = {}) {
+    const headers = { ...(options.headers || {}) };
+    if (options.body !== undefined && !headers["Content-Type"]) headers["Content-Type"] = "application/json";
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    let response;
+    try {
+      response = await fetch(url, {
+        ...options, headers, cache: "no-store", signal: options.signal || controller.signal
+      });
+    } finally {
+      clearTimeout(timeout);
+    }
+    const type = response.headers.get("content-type") || "";
+    const data = type.includes("application/json") ? await response.json().catch(() => ({})) : {};
+    if (!response.ok) {
+      const code = data.error || (response.status === 401 ? "unauthorized" : "request_failed");
+      if (response.status === 401 && url !== "/api/admin/login") {
+        clearSession();
+        showLogin("Sua sessão expirou. Entre novamente.");
+      }
+      const error = new Error(code);
+      error.code = code;
+      error.status = response.status;
+      throw error;
+    }
+    return data;
+  }
+
+  function errorMessage(error) {
+    const messages = {
+      invalid_credentials: "Usuário ou senha incorretos.",
+      unauthorized: "Sua sessão expirou. Entre novamente.",
+      invalid_custom_days: "Informe uma duração personalizada válida.",
+      invalid_access_plan: "Selecione Basic ou Advanced.",
+      invalid_plan: "Selecione uma duração válida.",
+      invalid_hours: "Informe uma quantidade de horas válida.",
+      lifetime_key: "Keys lifetime não recebem horas.",
+      ip_change_limit_reached: "Esta key atingiu o limite de trocas de IPv4.",
+      not_found: "A key não foi encontrada.",
+      AbortError: "O servidor demorou para responder. Tente novamente."
+    };
+    return messages[error?.code || error?.message] || "Não foi possível concluir a operação.";
+  }
+
+  function clearSession() {
+    token = "";
+    try { localStorage.removeItem(STORAGE_KEY); } catch {}
+  }
+
+  function showLogin(message = "") {
+    $("#dashboard").hidden = true;
+    $("#loginScreen").hidden = false;
+    document.body.classList.remove("dashboard-open");
+    $("#loginError").textContent = message;
+    $("#loginButton").disabled = false;
+    $("#loginButton").textContent = "Entrar no gerador";
+    $("#password").value = "";
+  }
+
+  async function showDashboard(data) {
+    adminUsername = String(data?.username || adminUsername || "Administrador");
+    $("#adminName").textContent = adminUsername;
+    $("#adminName").title = adminUsername;
+    $("#loginScreen").hidden = true;
+    $("#dashboard").hidden = false;
+    document.body.classList.add("dashboard-open");
+    $("#loginError").textContent = "";
+    showPage("Generate");
+    await Promise.allSettled([loadStats(), loadHealth()]);
+  }
+
+  $("#loginForm").addEventListener("submit", async event => {
+    event.preventDefault();
+    const username = $("#username").value.trim();
+    const password = $("#password").value;
+    if (!username || !password) {
+      $("#loginError").textContent = "Informe usuário e senha.";
+      return;
+    }
+    const button = $("#loginButton");
+    button.disabled = true;
+    button.textContent = "Entrando...";
+    $("#loginError").textContent = "";
+    try {
+      const data = await api("/api/admin/login", {
+        method: "POST", body: JSON.stringify({ username, password })
+      });
+      if (!data?.ok || typeof data.token !== "string" || !data.token) throw new Error("request_failed");
+      token = data.token;
+      try { localStorage.setItem(STORAGE_KEY, token); } catch {}
+      await showDashboard(data);
+    } catch (error) {
+      $("#loginError").textContent = errorMessage(error);
+    } finally {
+      button.disabled = false;
+      button.textContent = "Entrar no gerador";
+    }
+  });
+
+  $("#logoutButton").addEventListener("click", () => {
+    clearSession();
+    selectedKeys.clear();
+    currentKeys = [];
+    generatedKeys = [];
+    showLogin();
+  });
+
+  function showPage(name) {
+    if (!["Generate", "Keys", "Config"].includes(name)) name = "Generate";
+    activePage = name;
+    $$(".panel-page").forEach(page => { page.hidden = page.dataset.panel !== name; });
+    $$(".nav-btn").forEach(button => {
+      const active = button.dataset.page === name;
+      button.classList.toggle("active", active);
+      if (active) button.setAttribute("aria-current", "page");
+      else button.removeAttribute("aria-current");
+    });
+    window.scrollTo(0, 0);
+    if (name === "Keys") loadKeys();
+    if (name === "Config") loadHealth();
+  }
+
+  $$(".nav-btn").forEach(button => button.addEventListener("click", () => showPage(button.dataset.page)));
+
+  function updateChoices() {
+    $$('[data-plan-choice]').forEach(button => {
+      const active = button.dataset.planChoice === accessPlan;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    $$('[data-duration-choice]').forEach(button => {
+      const active = button.dataset.durationChoice === durationPlan;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    $("#customDaysWrap").hidden = durationPlan !== "custom";
+  }
+
+  $$('[data-plan-choice]').forEach(button => button.addEventListener("click", () => {
+    accessPlan = button.dataset.planChoice === "advanced" ? "advanced" : "basic";
+    updateChoices();
+  }));
+  $$('[data-duration-choice]').forEach(button => button.addEventListener("click", () => {
+    durationPlan = button.dataset.durationChoice;
+    updateChoices();
+    if (durationPlan === "custom") $("#customDays").focus();
+  }));
+
+  async function loadStats() {
+    try {
+      const data = await api("/api/stats");
+      const stats = data.stats || {};
+      $("#statTotal").textContent = Number(stats.total || 0);
+      $("#statActive").textContent = Number(stats.active || 0);
+      $("#statUnused").textContent = Number(stats.unused || 0);
+      $("#statAdvanced").textContent = Number(stats.advanced || 0);
+    } catch {}
+  }
+
+  async function loadHealth() {
+    try {
+      const data = await api("/api/health");
+      const online = data?.ok === true && data.service === "proxygenerator";
+      $("#serviceStatus").textContent = online ? "Online" : "Indisponível";
+      $("#serviceStatus").className = `status-badge ${online ? "active" : "expired"}`;
+      $("#syncStatus").textContent = data.sync_configured ? "Integração privada configurada" : "Integração não configurada";
+    } catch {
+      $("#serviceStatus").textContent = "Indisponível";
+      $("#serviceStatus").className = "status-badge expired";
+      $("#syncStatus").textContent = "Não foi possível verificar";
+    }
+  }
+
+  $("#generateButton").addEventListener("click", async () => {
+    const button = $("#generateButton");
+    const quantity = Number($("#quantity").value);
+    const customDays = Number($("#customDays").value);
+    if (!Number.isInteger(quantity) || quantity < 1 || quantity > 100) {
+      $("#generateFeedback").textContent = "Use uma quantidade inteira entre 1 e 100.";
+      $("#generateFeedback").className = "feedback error";
+      return;
+    }
+    if (durationPlan === "custom" && (!Number.isFinite(customDays) || customDays <= 0 || customDays > 100000)) {
+      $("#generateFeedback").textContent = "Informe dias personalizados entre 0,01 e 100000.";
+      $("#generateFeedback").className = "feedback error";
+      $("#customDays").focus();
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "Gerando...";
+    $("#generateFeedback").textContent = "";
+    try {
+      const data = await api("/api/keys/generate", {
+        method: "POST",
+        body: JSON.stringify({
+          plan: durationPlan,
+          accessPlan,
+          customDays: durationPlan === "custom" ? customDays : undefined,
+          quantity,
+          note: $("#note").value.trim()
+        })
+      });
+      generatedKeys = Array.isArray(data.keys) ? data.keys : [];
+      $("#generated").textContent = generatedKeys.length ? generatedKeys.join("\n") : "Nenhuma key gerada.";
+      $("#copyGenerated").disabled = !generatedKeys.length;
+      $("#generateFeedback").textContent = `${generatedKeys.length} key(s) ${accessPlan} gerada(s) com sucesso.`;
+      $("#generateFeedback").className = "feedback";
+      $("#note").value = "";
+      await loadStats();
+      toast("Keys geradas e prontas para copiar");
+    } catch (error) {
+      $("#generateFeedback").textContent = errorMessage(error);
+      $("#generateFeedback").className = "feedback error";
+    } finally {
+      button.disabled = false;
+      button.textContent = "Gerar PROXY-IOS";
+    }
+  });
+
+  $("#copyGenerated").addEventListener("click", async () => {
+    if (!generatedKeys.length) return;
+    await copyText(generatedKeys.join("\n"));
+    toast(`${generatedKeys.length} key(s) copiada(s)`);
+  });
+
+  function formatDate(timestamp) {
+    if (timestamp === null || timestamp === undefined || timestamp === "") return "Lifetime";
+    const value = Number(timestamp);
+    if (!Number.isFinite(value) || value <= 0) return "—";
+    return new Intl.DateTimeFormat("pt-BR", { dateStyle: "short", timeStyle: "short" }).format(new Date(value));
+  }
+
+  function formatDuration(row) {
+    const names = { "1": "1 dia", "7": "7 dias", "30": "30 dias", lifetime: "Lifetime" };
+    if (names[row.plan]) return names[row.plan];
+    if (row.plan === "custom" && Number.isFinite(Number(row.duration_ms))) {
+      const days = Number(row.duration_ms) / 86400000;
+      return `${Number(days.toFixed(2))} dia(s)`;
+    }
+    return String(row.plan || "—");
+  }
+
+  function actionButton(action, label, danger = false) {
+    return `<button class="button small ghost${danger ? " danger" : ""}" type="button" data-action="${action}">${label}</button>`;
+  }
+
+  function renderActions(row) {
+    const buttons = [];
+    if (row.status === "active") buttons.push(actionButton("pause", "Pausar"));
+    if (row.status === "paused") buttons.push(actionButton("resume", "Retomar"));
+    buttons.push(actionButton("change-plan", row.access_plan === "advanced" ? "Tornar Basic" : "Tornar Advanced"));
+    buttons.push(actionButton("reset-ip", "Reset IPv4"));
+    buttons.push(actionButton("reset-key", "Reset key"));
+    buttons.push(actionButton("add-hours", "+ Horas"));
+    buttons.push(actionButton(row.status === "disabled" ? "enable" : "disable", row.status === "disabled" ? "Ativar" : "Desativar"));
+    buttons.push(actionButton("delete", "Excluir", true));
+    return `<details class="action-menu"><summary>Ações</summary><div class="action-popover">${buttons.join("")}</div></details>`;
+  }
+
+  function renderKeys() {
+    $("#resultCount").textContent = `${currentKeys.length} resultado(s)`;
+    $("#emptyState").hidden = currentKeys.length > 0;
+    $("#rows").innerHTML = currentKeys.map(row => {
+      const key = String(row.license_key || "");
+      const plan = row.access_plan === "advanced" ? "advanced" : "basic";
+      const status = ["unused", "active", "paused", "disabled", "expired"].includes(row.status) ? row.status : "disabled";
+      return `<tr data-key="${escapeHTML(key)}">
+        <td class="select-cell" data-label="SELECIONAR"><input class="check key-check" type="checkbox" data-select-key="${escapeHTML(key)}" aria-label="Selecionar ${escapeHTML(key)}"></td>
+        <td class="key-td" data-label="KEY"><strong class="key-code">${escapeHTML(key)}</strong>${row.note ? `<span class="key-note" title="${escapeHTML(row.note)}">${escapeHTML(row.note)}</span>` : ""}</td>
+        <td data-label="PLANO"><span class="plan-badge ${plan}">${plan === "advanced" ? "Advanced" : "Basic"}</span></td>
+        <td data-label="DURAÇÃO">${escapeHTML(formatDuration(row))}</td>
+        <td data-label="STATUS"><span class="status-badge ${status}">${escapeHTML(status)}</span></td>
+        <td data-label="EXPIRA">${escapeHTML(formatDate(row.expires_at))}</td>
+        <td data-label="IPV4"><span class="ip-value">${row.bound_ipv4 ? escapeHTML(row.bound_ipv4) : "—"}</span></td>
+        <td data-label="AÇÕES">${renderActions(row)}</td>
+      </tr>`;
+    }).join("");
+    selectedKeys.clear();
+    updateSelection();
+  }
+
+  async function loadKeys() {
+    const requestId = ++keysRequestId;
+    const params = new URLSearchParams();
+    const search = $("#search").value.trim();
+    if (search) params.set("q", search);
+    if (statusFilter) params.set("status", statusFilter);
+    $("#refresh").disabled = true;
+    try {
+      const data = await api(`/api/keys?${params}`);
+      if (requestId !== keysRequestId) return;
+      currentKeys = Array.isArray(data.keys) ? data.keys : [];
+      renderKeys();
+    } catch (error) {
+      if (requestId === keysRequestId) toast(errorMessage(error));
+    } finally {
+      if (requestId === keysRequestId) $("#refresh").disabled = false;
+    }
+  }
+
+  function updateSelection() {
+    const checks = $$(".key-check");
+    selectedKeys = new Set(checks.filter(check => check.checked).map(check => check.dataset.selectKey));
+    $("#selectedCount").textContent = `${selectedKeys.size} selecionada(s)`;
+    $("#copySelected").disabled = selectedKeys.size === 0;
+    $("#deleteSelected").disabled = selectedKeys.size === 0;
+    $("#selectAll").checked = checks.length > 0 && checks.every(check => check.checked);
+    $("#selectAll").indeterminate = selectedKeys.size > 0 && selectedKeys.size < checks.length;
+  }
+
+  $("#rows").addEventListener("change", event => {
+    if (event.target.matches(".key-check")) updateSelection();
+  });
+  $("#selectAll").addEventListener("change", event => {
+    $$(".key-check").forEach(check => { check.checked = event.target.checked; });
+    updateSelection();
+  });
+  $("#copySelected").addEventListener("click", async () => {
+    if (!selectedKeys.size) return;
+    await copyText([...selectedKeys].join("\n"));
+    toast(`${selectedKeys.size} key(s) copiada(s)`);
+  });
+
+  $$('[data-status-filter]').forEach(button => button.addEventListener("click", () => {
+    statusFilter = button.dataset.statusFilter;
+    $$('[data-status-filter]').forEach(item => item.classList.toggle("active", item === button));
+    loadKeys();
+  }));
+  $("#refresh").addEventListener("click", () => Promise.allSettled([loadKeys(), loadStats()]));
+  $("#search").addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(loadKeys, 250);
+  });
+
+  function openDialog({ title, text, confirmText = "Confirmar", danger = false, input = null }) {
+    clearTimeout(modalCloseTimer);
+    modalReturnFocus = document.activeElement;
+    $("#modalTitle").textContent = title;
+    $("#modalText").textContent = text;
+    $("#modalConfirm").textContent = confirmText;
+    $("#modalConfirm").classList.toggle("danger", danger);
+    $("#modalInputWrap").hidden = !input;
+    if (input) {
+      $("#modalInputLabel").textContent = input.label || "Valor";
+      const element = $("#modalInput");
+      element.type = input.type || "text";
+      element.value = input.value ?? "";
+      element.min = input.min ?? "";
+      element.max = input.max ?? "";
+      element.step = input.step ?? "";
+      element.placeholder = input.placeholder || "";
+    }
+    $("#modal").hidden = false;
+    document.body.classList.add("modal-open");
+    requestAnimationFrame(() => {
+      $("#modal").classList.add("open");
+      (input ? $("#modalInput") : $("#modalCancel")).focus({ preventScroll: true });
+      if (input) $("#modalInput").select();
+    });
+    return new Promise(resolve => { modalResolver = resolve; });
+  }
+
+  function closeDialog(value) {
+    if (!modalResolver) return;
+    const resolve = modalResolver;
+    modalResolver = null;
+    $("#modal").classList.remove("open");
+    document.body.classList.remove("modal-open");
+    modalCloseTimer = setTimeout(() => { $("#modal").hidden = true; }, reducedMotion.matches ? 0 : 160);
+    if (modalReturnFocus?.isConnected) modalReturnFocus.focus({ preventScroll: true });
+    resolve(value);
+  }
+
+  $("#modalCancel").addEventListener("click", () => closeDialog(null));
+  $("#modalConfirm").addEventListener("click", () => {
+    if (!$("#modalInputWrap").hidden) {
+      const input = $("#modalInput");
+      if (!input.reportValidity()) return;
+      closeDialog(input.value);
+    } else closeDialog(true);
+  });
+  $("#modal").addEventListener("click", event => { if (event.target === $("#modal")) closeDialog(null); });
+  $("#modalInput").addEventListener("keydown", event => {
+    if (event.key === "Enter") { event.preventDefault(); $("#modalConfirm").click(); }
+  });
+  document.addEventListener("keydown", event => {
+    if ($("#modal").hidden) return;
+    if (event.key === "Escape") { event.preventDefault(); closeDialog(null); return; }
+    if (event.key !== "Tab") return;
+    const focusable = $$("#modalCard button:not(:disabled), #modalInput:not(:disabled)").filter(element => !element.closest("[hidden]"));
+    if (!focusable.length) return;
+    const first = focusable[0], last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+  });
+
+  document.addEventListener("click", event => {
+    const details = event.target.closest("details.action-menu");
+    $$("details.action-menu[open]").forEach(menu => { if (menu !== details) menu.open = false; });
+  });
+
+  async function simpleKeyAction(key, action) {
+    await api(`/api/keys/${encodeURIComponent(key)}/${action}`, { method: "POST" });
+    await Promise.allSettled([loadKeys(), loadStats()]);
+    toast("Key atualizada");
+  }
+
+  async function handleKeyAction(key, action, menu) {
+    if (menu) menu.open = false;
+    try {
+      if (["pause", "resume", "disable", "enable"].includes(action)) {
+        await simpleKeyAction(key, action);
+        return;
+      }
+      if (action === "reset-ip") {
+        const confirmed = await openDialog({ title: "Resetar IPv4", text: "O IPv4 registrado será removido. O status e a validade da key não serão alterados.", confirmText: "Resetar IPv4" });
+        if (!confirmed) return;
+        await simpleKeyAction(key, "reset-ipv4");
+        toast("IPv4 resetado");
+        return;
+      }
+      if (action === "reset-key") {
+        const confirmed = await openDialog({ title: "Regenerar key", text: "Uma nova key será criada mantendo plano, duração, status e validade atuais.", confirmText: "Regenerar" });
+        if (!confirmed) return;
+        const data = await api(`/api/keys/${encodeURIComponent(key)}/reset-key`, { method: "POST" });
+        await copyText(data.new_key);
+        await loadKeys();
+        toast("Nova key criada e copiada");
+        return;
+      }
+      if (action === "change-plan") {
+        const row = currentKeys.find(item => item.license_key === key);
+        const nextPlan = row?.access_plan === "advanced" ? "basic" : "advanced";
+        const confirmed = await openDialog({ title: `Alterar para ${nextPlan === "advanced" ? "Advanced" : "Basic"}`, text: "Somente o plano funcional será alterado. Duração, validade, status e IPv4 permanecem iguais.", confirmText: "Alterar plano" });
+        if (!confirmed) return;
+        await api(`/api/keys/${encodeURIComponent(key)}/plan`, { method: "POST", body: JSON.stringify({ accessPlan: nextPlan }) });
+        await Promise.allSettled([loadKeys(), loadStats()]);
+        toast(`Plano alterado para ${nextPlan === "advanced" ? "Advanced" : "Basic"}`);
+        return;
+      }
+      if (action === "add-hours") {
+        const answer = await openDialog({ title: "Adicionar horas", text: "Informe quantas horas serão adicionadas à key.", confirmText: "Adicionar", input: { label: "Quantidade de horas", type: "number", value: "1", min: "0.01", max: "100000", step: "0.01" } });
+        if (answer === null) return;
+        const hours = Number(answer);
+        if (!Number.isFinite(hours) || hours <= 0 || hours > 100000) { toast("Quantidade de horas inválida"); return; }
+        await api(`/api/keys/${encodeURIComponent(key)}/add-hours`, { method: "POST", body: JSON.stringify({ hours }) });
+        await loadKeys();
+        toast(`${hours} hora(s) adicionada(s)`);
+        return;
+      }
+      if (action === "delete") {
+        const confirmed = await openDialog({ title: "Excluir key", text: `Excluir permanentemente ${key}? Essa ação não pode ser desfeita.`, confirmText: "Excluir", danger: true });
+        if (!confirmed) return;
+        await api(`/api/keys/${encodeURIComponent(key)}`, { method: "DELETE" });
+        await Promise.allSettled([loadKeys(), loadStats()]);
+        toast("Key excluída");
+      }
+    } catch (error) {
+      toast(errorMessage(error));
+    }
+  }
+
+  $("#rows").addEventListener("click", event => {
+    const button = event.target.closest("[data-action]");
+    if (!button) return;
+    const row = button.closest("tr[data-key]");
+    const menu = button.closest("details.action-menu");
+    if (row) handleKeyAction(row.dataset.key, button.dataset.action, menu);
+  });
+
+  $("#deleteSelected").addEventListener("click", async () => {
+    if (!selectedKeys.size || globalBusy) return;
+    const total = selectedKeys.size;
+    const confirmed = await openDialog({ title: "Excluir keys selecionadas", text: `Excluir permanentemente ${total} key(s)? Essa ação não pode ser desfeita.`, confirmText: "Excluir todas", danger: true });
+    if (!confirmed) return;
+    globalBusy = true;
+    $("#deleteSelected").disabled = true;
+    let deleted = 0;
+    try {
+      for (const key of [...selectedKeys]) {
+        try {
+          await api(`/api/keys/${encodeURIComponent(key)}`, { method: "DELETE" });
+          deleted++;
+        } catch (error) {
+          if (error.status !== 404) throw error;
+        }
+      }
+      toast(`${deleted} key(s) excluída(s)`);
+      await Promise.allSettled([loadKeys(), loadStats()]);
+    } catch (error) {
+      toast(errorMessage(error));
+      await loadKeys();
+    } finally {
+      globalBusy = false;
+      updateSelection();
+    }
+  });
+
+  function setGlobalDisabled(disabled) {
+    ["#pauseAll", "#resumeAll", "#resetIpv4All", "#addHoursAll", "#bulkHours"].forEach(selector => { $(selector).disabled = disabled; });
+  }
+
+  async function globalAction({ action, title, text, confirmText, body, success }) {
+    if (globalBusy) return;
+    const confirmed = await openDialog({ title, text, confirmText });
+    if (!confirmed) return;
+    globalBusy = true;
+    setGlobalDisabled(true);
+    try {
+      const data = await api(`/api/keys/${action}`, { method: "POST", ...(body ? { body: JSON.stringify(body) } : {}) });
+      await Promise.allSettled([loadKeys(), loadStats()]);
+      toast(success(data));
+    } catch (error) {
+      toast(errorMessage(error));
+    } finally {
+      globalBusy = false;
+      setGlobalDisabled(false);
+    }
+  }
+
+  $("#pauseAll").addEventListener("click", () => globalAction({
+    action: "pause-all", title: "Pausar todas as keys", text: "As keys ativas serão pausadas e o tempo restante será preservado.", confirmText: "Pausar todas",
+    success: data => `${Number(data.affected || 0)} key(s) pausada(s)`
+  }));
+  $("#resumeAll").addEventListener("click", () => globalAction({
+    action: "resume-all", title: "Despausar todas as keys", text: "As keys pausadas voltarão a ficar ativas e a contagem continuará.", confirmText: "Despausar todas",
+    success: data => `${Number(data.affected || 0)} key(s) retomada(s)`
+  }));
+  $("#resetIpv4All").addEventListener("click", () => globalAction({
+    action: "reset-ipv4-all", title: "Resetar IPv4 de todas", text: "O IPv4 registrado será removido de todas as keys. Status e validade não serão alterados.", confirmText: "Resetar todas",
+    success: data => `IPv4 resetado em ${Number(data.affected || 0)} key(s)`
+  }));
+  $("#addHoursAll").addEventListener("click", () => {
+    const hours = Number($("#bulkHours").value);
+    if (!Number.isFinite(hours) || hours <= 0 || hours > 100000) { toast("Informe horas entre 0,01 e 100000"); $("#bulkHours").focus(); return; }
+    globalAction({
+      action: "add-hours-all", title: "Adicionar horas a todas", text: `${hours} hora(s) serão adicionadas às keys não lifetime. Keys expiradas serão reativadas com o novo tempo.`, confirmText: "Adicionar a todas", body: { hours },
+      success: data => `${Number(data.affected || 0)} key(s) atualizada(s); ${Number(data.skipped_lifetime || 0)} lifetime ignorada(s)`
+    });
+  });
+
+  async function restoreSession() {
+    if (!token) { showLogin(); return; }
+    try {
+      const data = await api("/api/admin/me");
+      await showDashboard(data);
+    } catch {
+      if (token) showLogin();
+    }
+  }
+
+  // Mesma atmosfera visual da PROXY IOS: pétalas e luz radial no cursor.
+  const canvas = $("#petals");
+  const context = canvas.getContext("2d", { alpha: true });
+  const light = $("#cursor-light");
+  let width = 0, height = 0, dpr = 1, petals = [], frameId = 0, lastTime = 0;
+  let lightX = 0, lightY = 0, targetX = 0, targetY = 0, lightOpacity = 0, targetOpacity = 0;
+  const random = (min, max) => min + Math.random() * (max - min);
+  function makePetal(initial) {
+    return { x: random(-20, width + 20), y: initial ? random(-30, height + 30) : random(-110, -20), size: random(3.4, 7.2), speed: random(28, 58), drift: random(8, 24), frequency: random(.45, 1.05), phase: random(0, Math.PI * 2), angle: random(0, Math.PI * 2), spin: random(-.72, .72), alpha: random(.18, .5) };
+  }
+  function resizeCanvas() {
+    width = innerWidth; height = innerHeight; dpr = Math.min(devicePixelRatio || 1, 1.5);
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+    canvas.style.width = `${width}px`; canvas.style.height = `${height}px`;
+    context.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const count = Math.max(14, Math.min(width < 600 ? 24 : 38, Math.floor(width / 42)));
+    petals = Array.from({ length: count }, () => makePetal(true));
+    drawPetals(0);
+  }
+  function drawPetals(delta) {
+    context.clearRect(0, 0, width, height);
+    for (const petal of petals) {
+      if (delta) {
+        petal.y += petal.speed * delta;
+        petal.x += Math.sin(lastTime * .001 * petal.frequency + petal.phase) * petal.drift * delta;
+        petal.angle += petal.spin * delta;
+        if (petal.y > height + 24 || petal.x < -60 || petal.x > width + 60) Object.assign(petal, makePetal(false));
+      }
+      const size = petal.size;
+      context.save(); context.translate(petal.x, petal.y); context.rotate(petal.angle);
+      context.beginPath(); context.moveTo(0, -size);
+      context.bezierCurveTo(size * .82, -size * .5, size * .72, size * .5, 0, size);
+      context.bezierCurveTo(-size * .72, size * .5, -size * .82, -size * .5, 0, -size);
+      context.fillStyle = `rgba(240,240,240,${petal.alpha})`; context.fill(); context.restore();
+    }
+  }
+  function renderLight() {
+    const ease = reducedMotion.matches ? 1 : .075;
+    lightX += (targetX - lightX) * ease; lightY += (targetY - lightY) * ease;
+    lightOpacity += (targetOpacity - lightOpacity) * (reducedMotion.matches ? 1 : .09);
+    light.style.transform = `translate3d(${lightX - light.offsetWidth / 2}px,${lightY - light.offsetHeight / 2}px,0)`;
+    light.style.opacity = lightOpacity.toFixed(3);
+  }
+  function frame(now) {
+    const delta = Math.min(Math.max((now - lastTime) / 1000, 0), .12);
+    lastTime = now; drawPetals(delta); renderLight(); frameId = requestAnimationFrame(frame);
+  }
+  function startMotion() {
+    if (reducedMotion.matches || frameId || document.hidden) return;
+    lastTime = performance.now(); frameId = requestAnimationFrame(frame);
+  }
+  function stopMotion() { if (frameId) cancelAnimationFrame(frameId); frameId = 0; }
+  window.addEventListener("resize", resizeCanvas, { passive: true });
+  window.addEventListener("pointermove", event => {
+    targetX = event.clientX; targetY = event.clientY; targetOpacity = event.pointerType === "touch" ? .7 : 1;
+    if (!lightX && !lightY) { lightX = targetX; lightY = targetY; }
+  }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => { targetOpacity = 0; }, { passive: true });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) stopMotion(); else startMotion(); });
+  reducedMotion.addEventListener?.("change", () => { stopMotion(); targetOpacity = 0; lightOpacity = 0; drawPetals(0); startMotion(); });
+  resizeCanvas(); startMotion(); updateChoices(); restoreSession();
+})();
+</script>
+</body>
+</html>
+

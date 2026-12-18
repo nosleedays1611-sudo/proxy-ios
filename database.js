@@ -1,17 +1,18 @@
 const path = require("path");
 const fs = require("fs");
-const Database = require("better-sqlite3");
+// SQLite nativo do Node.js: não exige compilação nem scripts de instalação.
+const { DatabaseSync } = require("node:sqlite");
 
 const databaseFile = path.resolve(
   process.env.DATABASE_FILE || path.join(__dirname, "data", "proxy-generator.sqlite")
 );
 fs.mkdirSync(path.dirname(databaseFile), { recursive: true });
 
-const db = new Database(databaseFile);
-db.pragma("journal_mode = WAL");
-db.pragma("foreign_keys = ON");
-db.pragma("busy_timeout = 5000");
-db.pragma("synchronous = NORMAL");
+const db = new DatabaseSync(databaseFile);
+db.exec("PRAGMA journal_mode = WAL");
+db.exec("PRAGMA foreign_keys = ON");
+db.exec("PRAGMA busy_timeout = 5000");
+db.exec("PRAGMA synchronous = NORMAL");
 
 db.exec(`
   CREATE TABLE IF NOT EXISTS keys (
